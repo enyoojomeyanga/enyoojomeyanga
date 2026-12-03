@@ -1,4 +1,4 @@
-# Enyo-ojo Excel Meyanga
+# Excel Enyo-ojo Meyanga
 
 **Aspiring AI Engineer | Junior Software Developer**
 
