@@ -1,16 +1,27 @@
-## Hi there 👋
+# Enyo-ojo Excel Meyanga
 
-<!--
-**enyoojomeyanga/enyoojomeyanga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring AI Engineer | Junior Software Developer**
 
-Here are some ideas to get you started:
+Talent Nation trainee based in Nigeria, developing programming foundations and exploring applied AI. Currently transitioning from Go to Python and building business websites through AI-assisted development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [Flourish Catering and Events](https://github.com/enyoojomeyanga/catering-event-web) | Astro, TypeScript, responsive website | Development |
+| [GenZ Resort](https://github.com/enyoojomeyanga/genz-resort) | HTML and CSS hospitality website | Prototype |
+| [Go Projects](https://github.com/enyoojomeyanga/Go-Projects) | Text processing and command-line programming | Learning exercises |
+| [RouteIQ](https://github.com/enyoojomeyanga/routeiq) | Customer support intent classification | Learning project in development |
+
+## Technical background
+
+- Go programming foundations
+- Git, GitHub, Linux, VS Code and Vercel
+- AI-assisted development with Codex
+- Currently learning Python and machine learning
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/enyoojomeyanga)
+
+Open to internships, mentorship and collaborative learning.
